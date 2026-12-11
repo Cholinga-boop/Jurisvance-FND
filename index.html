@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jurisvance FND es una plataforma educativa que conecta el Derecho, la empresa y la tecnología.">
+    <meta name="theme-color" content="#0A2145">
+    <title>Jurisvance FND | Derecho, Empresa y Tecnología</title>
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y MENÚ -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#inicio" class="logo" aria-label="Jurisvance FND, ir al inicio">
+                <span class="logo-main">JURISVANCE</span>
+                <span class="logo-accent">FND</span>
+            </a>
+
+            <button
+                id="menu-toggle"
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+            >☰</button>
+
+            <nav id="nav-menu" class="nav-menu" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#biblioteca">Biblioteca</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto" class="nav-contact">Contacto</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+                    <span class="eyebrow">DERECHO · EMPRESA · TECNOLOGÍA</span>
+
+                    <h1>
+                        Soluciones legales que
+                        <span>impulsan tu negocio.</span>
+                    </h1>
+
+                    <p>
+                        Te brindamos herramientas y conocimientos digitales
+                        para comprender el mundo jurídico, fortalecer tus ideas
+                        y descubrir nuevas oportunidades empresariales para
+                        salir adelante con tu emprendimiento.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#biblioteca" class="btn btn-primary">
+                            Explorar biblioteca
+                        </a>
+
+                        <a href="#nosotros" class="btn btn-secondary">
+                            Conocer el proyecto
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-label="Presentación de Jurisvance FND">
+                    <div class="hero-card">
+                        <span class="hero-card-icon" aria-hidden="true">⚖</span>
+
+                        <h2>Jurisvance FND</h2>
+
+                        <p>Conocimiento jurídico para un futuro digital.</p>
+
+                        <div class="hero-card-line"></div>
+
+                        <span class="hero-card-small">
+                            INNOVACIÓN Y CONOCIMIENTO
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="section" id="servicios">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">LO QUE ENCONTRARÁS</span>
+                    <h2>Nuestros servicios</h2>
+
+                    <p>
+                        Recursos educativos y herramientas para comprender
+                        conceptos jurídicos y empresariales.
+                    </p>
+                </div>
+
+                <div class="grid grid-3">
+
+                    <article class="card">
+                        <span class="card-icon" aria-hidden="true">⚖</span>
+                        <h3>Orientación jurídica educativa</h3>
+
+                        <p>
+                            Información general para conocer derechos,
+                            obligaciones y conceptos legales.
+                        </p>
+
+                        <a href="#biblioteca">Explorar contenidos →</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-icon" aria-hidden="true">▣</span>
+                        <h3>Conocimiento empresarial</h3>
+
+                        <p>
+                            Recursos para comprender el emprendimiento,
+                            la formalización y la organización de negocios.
+                        </p>
+
+                        <a href="#biblioteca">Explorar contenidos →</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-icon" aria-hidden="true">⌘</span>
+                        <h3>Innovación tecnológica</h3>
+
+                        <p>
+                            Conoce herramientas digitales y nuevas
+                            posibilidades para el entorno jurídico.
+                        </p>
+
+                        <a href="#biblioteca">Explorar contenidos →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BIBLIOTECA -->
+        <section class="section section-soft" id="biblioteca">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">CENTRO DE CONOCIMIENTO</span>
+                    <h2>Biblioteca Jurisvance</h2>
+
+                    <p>
+                        Un espacio para aprender y consultar información
+                        jurídica, empresarial y tecnológica.
+                    </p>
+                </div>
+
+                <div id="biblioteca-listado">
+
+                    <div class="buscador">
+                        <label class="sr-only" for="busqueda">
+                            Buscar en la biblioteca
+                        </label>
+
+                        <input
+                            type="search"
+                            id="busqueda"
+                            placeholder="Buscar un tema..."
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <p
+                        id="contador-resultados"
+                        class="contador-resultados"
+                        aria-live="polite"
+                    >
+                        Cargando contenidos...
+                    </p>
+
+                    <div class="filtros-biblioteca" aria-label="Filtrar por categoría">
+
+                        <button class="filtro activo" data-categoria="TODOS"
+                            type="button" aria-pressed="true">
+                            Todos
+                        </button>
+
+                        <button class="filtro" data-categoria="DERECHO"
+                            type="button" aria-pressed="false">
+                            Derecho
+                        </button>
+
+                        <button class="filtro" data-categoria="EMPRESA"
+                            type="button" aria-pressed="false">
+                            Empresa
+                        </button>
+
+                        <button class="filtro" data-categoria="EMPRENDIMIENTO"
+                            type="button" aria-pressed="false">
+                            Emprendimiento
+                        </button>
+
+                        <button class="filtro" data-categoria="TECNOLOGIA"
+                            type="button" aria-pressed="false">
+                            Tecnología
+                        </button>
+
+                    </div>
+
+                    <div id="biblioteca-contenidos" class="grid grid-2"></div>
+
+                    <p id="sin-resultados" class="sin-resultados" hidden>
+                        No se encontraron contenidos. Intenta otra búsqueda.
+                    </p>
+
+                </div>
+
+                <!-- DETALLE DE CADA CONTENIDO -->
+                <article id="detalle-contenido" class="detalle-contenido" hidden>
+
+                    <span id="detalle-categoria" class="card-label"></span>
+
+                    <h2 id="detalle-titulo"></h2>
+
+                    <p id="detalle-descripcion"></p>
+
+                    <button
+                        type="button"
+                        id="cerrar-detalle"
+                        class="btn btn-primary"
+                    >
+                        Volver a la biblioteca
+                    </button>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SOBRE NOSOTROS -->
+        <section class="section section-dark" id="nosotros">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">CONOCE JURISVANCE</span>
+                    <h2>Sobre nuestro proyecto</h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div>
+                        <h3>Una visión hacia el futuro digital</h3>
+
+                        <p>
+                            Jurisvance FND es un proyecto educativo que busca
+                            acercar el conocimiento jurídico y empresarial
+                            a las personas mediante herramientas digitales.
+                        </p>
+
+                        <p>
+                            Nuestro propósito es facilitar el acceso a
+                            información, promover el aprendizaje y explorar
+                            las oportunidades que ofrece la tecnología.
+                        </p>
+                    </div>
+
+                    <div class="about-highlight">
+                        <span class="about-number">FND</span>
+
+                        <p>
+                            Conocimiento, innovación y oportunidades
+                            para el futuro.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="section" id="contacto">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">HABLEMOS</span>
+                    <h2>Contacto</h2>
+
+                    <p>
+                        ¿Tienes una pregunta o una sugerencia?
+                        Puedes probar nuestro formulario.
+                    </p>
+                </div>
+
+                <div class="contact-container">
+
+                    <form id="contact-form" novalidate>
+
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Escribe tu nombre"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="ejemplo@correo.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                rows="5"
+                                placeholder="Escribe tu mensaje"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Probar formulario
+                        </button>
+
+                        <p
+                            id="form-message"
+                            class="form-message"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+
+                        <p class="form-note">
+                            Formulario demostrativo: no envía ni almacena
+                            información. No compartas datos personales sensibles.
+                        </p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+                    <a href="#inicio" class="logo footer-logo">
+                        <span class="logo-main">JURISVANCE</span>
+                        <span class="logo-accent">FND</span>
+                    </a>
+
+                    <p>Soluciones legales que impulsan tu negocio.</p>
+                </div>
+
+                <nav class="footer-links" aria-label="Navegación del pie de página">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#biblioteca">Biblioteca</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#contacto">Contacto</a>
+                </nav>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="current-year"></span>
+                    Jurisvance FND. Proyecto educativo.
+                </p>
+
+                <p>
+                    Información general con fines educativos.
+                    No constituye asesoría legal.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
